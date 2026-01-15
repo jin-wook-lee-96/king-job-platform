@@ -28,3 +28,7 @@ yarn-error.log*
 
 # Project specific
 backend/jobs.db
+
+# Vite
+.vite/
+
